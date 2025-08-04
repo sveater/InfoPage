@@ -7,8 +7,8 @@ import { ArrowRight, ArrowUp, Check, Clock } from "lucide-react";
 export default function ContentSection() {
   const content = [
     {
-      title: "The Future of Web Development",
-      excerpt: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam...",
+      title: "Why My Code Works on My Machine",
+      excerpt: "A comprehensive guide to the ancient art of environmental mysticism. Includes debugging rituals, the sacred 'it works on localhost' chant, and why your production server clearly has trust issues.",
       category: "Technology",
       categoryColor: "bg-blue-100 text-blue-800",
       date: "March 15, 2024",
@@ -18,8 +18,8 @@ export default function ContentSection() {
       image: "https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=400&h=250&fit=crop"
     },
     {
-      title: "Modern UI Design Principles",
-      excerpt: "Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse...",
+      title: "Designer vs Developer: The Eternal Battle",
+      excerpt: "Can a 2px border radius really make users 47% happier? We investigate this and other important questions like 'Is this blue or is this blue?'",
       category: "Design",
       categoryColor: "bg-green-100 text-green-800",
       date: "March 12, 2024",
@@ -29,8 +29,8 @@ export default function ContentSection() {
       image: "https://images.unsplash.com/photo-1558655146-d09347e92766?w=400&h=250&fit=crop"
     },
     {
-      title: "Building Effective Teams",
-      excerpt: "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis...",
+      title: "How to Explain Tech to Your Cat",
+      excerpt: "Advanced communication strategies for when your feline coworker judges your code review comments. Warning: May result in increased keyboard sitting and mysterious paw-induced Git commits.",
       category: "Business",
       categoryColor: "bg-yellow-100 text-yellow-800",
       date: "March 10, 2024",
@@ -48,10 +48,10 @@ export default function ContentSection() {
   ];
 
   const recentActivity = [
-    { user: "John Doe", action: "completed a new project", time: "2 hours ago", color: "bg-green-500" },
-    { user: "Sarah Smith", action: "uploaded new designs", time: "4 hours ago", color: "bg-blue-500" },
-    { user: "Team Meeting", action: "scheduled for tomorrow", time: "6 hours ago", color: "bg-yellow-500" },
-    { user: "System Update", action: "completed successfully", time: "8 hours ago", color: "bg-red-500" }
+    { user: "John Doe", action: "finally figured out why the printer wasn't working (it wasn't plugged in)", time: "2 hours ago", color: "bg-green-500" },
+    { user: "Sarah Smith", action: "created a design so good it made the client cry (happy tears, we hope)", time: "4 hours ago", color: "bg-blue-500" },
+    { user: "Coffee Machine", action: "broke down and caused office-wide panic", time: "6 hours ago", color: "bg-yellow-500" },
+    { user: "Office Plant", action: "grew 2mm and is now our most productive team member", time: "8 hours ago", color: "bg-red-500" }
   ];
 
   return (

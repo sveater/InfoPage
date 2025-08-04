@@ -41,7 +41,7 @@ export default function StatsSection() {
             Platform Statistics
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-xl text-slate-600">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus magnam voluptatum cupiditate veritatis.
+            These numbers are 100% real... well, at least as real as any other made-up statistics on the internet! 📊
           </p>
         </div>
 

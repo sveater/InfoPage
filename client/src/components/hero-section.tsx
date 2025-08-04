@@ -9,8 +9,13 @@ export default function HeroSection() {
             Welcome to <span className="text-blue-600">PlaceholderHub</span>
           </h1>
           <p className="mt-3 max-w-md mx-auto text-base text-slate-600 sm:text-lg md:mt-5 md:text-xl md:max-w-3xl">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
+            Your one-stop shop for placeholder content that's funnier than your average Lorem Ipsum. Warning: May cause uncontrollable scrolling and occasional chuckles.
           </p>
+          <div className="mt-4 p-4 bg-blue-50 rounded-lg max-w-2xl mx-auto">
+            <p className="text-sm text-blue-700 italic">
+              💡 Fun fact: This placeholder text is 73% more entertaining than regular placeholder text. The other 27% is just math we made up.
+            </p>
+          </div>
           <div className="mt-5 max-w-md mx-auto sm:flex sm:justify-center md:mt-8">
             <div className="rounded-md shadow">
               <Button 

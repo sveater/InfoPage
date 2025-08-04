@@ -37,7 +37,7 @@ export default function Footer() {
           <div className="col-span-1 md:col-span-2">
             <h3 className="text-xl font-bold mb-4">PlaceholderHub</h3>
             <p className="text-slate-300 mb-4 max-w-md">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+              We put the 'fun' in 'functional requirements' and the 'ha' in 'hackathon'. Our lawyers made us add this disclaimer: Results may vary, batteries not included, void where prohibited by common sense.
             </p>
             <div className="flex space-x-4">
               {socialLinks.map((social, index) => {

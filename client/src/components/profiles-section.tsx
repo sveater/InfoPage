@@ -8,7 +8,7 @@ export default function ProfilesSection() {
     {
       name: "Sarah Johnson",
       role: "Senior Developer",
-      bio: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.",
+      bio: "Codes so well that even her bugs look intentional. Currently debugging why her coffee machine isn't responding to JavaScript.",
       avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b47c?w=150&h=150&fit=crop&crop=face",
       initials: "SJ",
       social: [
@@ -20,7 +20,7 @@ export default function ProfilesSection() {
     {
       name: "Michael Chen",
       role: "UI/UX Designer",
-      bio: "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.",
+      bio: "Makes pixels so perfect they file for copyright infringement. Believes Comic Sans has feelings and shouldn't be bullied.",
       avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
       initials: "MC",
       social: [
@@ -32,7 +32,7 @@ export default function ProfilesSection() {
     {
       name: "Emma Rodriguez",
       role: "Product Manager",
-      bio: "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla.",
+      bio: "Turns 'it would be nice if...' into 'this must be done yesterday.' Has a PhD in explaining why simple changes take 3 sprints.",
       avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&h=150&fit=crop&crop=face",
       initials: "ER",
       social: [
